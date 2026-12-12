@@ -5,7 +5,7 @@
 
 # Hey, I'm Gautham Madhavankutty 👋
 
-### `gthm` • Full-Stack Developer • CSE Student
+### Full-Stack Developer • CSE Student
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Building+things+that+solve+problems;Full-Stack+Web+Developer;JavaScript+%7C+React+%7C+Node.js;Learning%2C+Building%2C+Improving." alt="Typing SVG" />
 
