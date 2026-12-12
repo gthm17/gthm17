@@ -119,30 +119,6 @@ A hyperlocal marketplace for nearby product discovery, personalised recommendati
  
 ---
  
-### 💼 Jobby App
-**Job Search Application**
- 
-- JWT login and route authorization.
-- Combinable search, employment-type, and salary filters.
-- Similar-job recommendations with loading, empty, failure, and retry states.
- 
-**Tech:** React • JavaScript • REST APIs
- 
----
- 
-### 📝 Notepad
-**React Revision Project**
- 
-A responsive note-taking application built to strengthen my React fundamentals.
- 
-- Create, edit and delete notes.
-- Component-based architecture.
-- Modal-based note creation and editing.
-- State management using React Hooks.
- 
-**Tech:** React • JavaScript • Styled Components
- 
----
  
 ## 📊 GitHub Statistics
  
