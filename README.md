@@ -26,7 +26,7 @@ I'm a Computer Science and Engineering student passionate about building softwar
 - 💻 Focused on Full-Stack Web Development.
 - 🚀 Building practical applications using the MERN stack.
 - 🧠 Practising Data Structures & Algorithms.
-- 🛠️ Interested in software engineering, system design, and game development.
+- 🛠️ Interested in software engineering and system design.
 - 🎯 My goal: Become a strong software engineer who builds products that make a difference.
 
 I believe in learning by building, breaking things, fixing them, and repeating the process.
