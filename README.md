@@ -72,14 +72,6 @@ A full-stack prediction platform with **100+ registered users**. It uses the foo
  
 A hyperlocal marketplace for nearby product discovery, personalized recommendations, and vendor demand insights. I handle **system architecture, MERN integration, and team coordination**, and I'm exploring demand forecasting, location privacy, and trusted reviews.
  
-### 💼 Jobby App: Job Search Application
-`React` `JavaScript` `REST APIs`
- 
-Includes JWT login and route authorization, profile, job-listing, and job-detail API integration, combinable search, employment-type, and salary filters, similar-job recommendations, and proper loading, empty, failure, and retry states.
- 
-> 🔗 Pin your best 4–6 repos on your profile so they appear right below this README.
- 
----
  
 ## 📊 GitHub Stats
  
